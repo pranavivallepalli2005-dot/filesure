@@ -1,0 +1,28 @@
+{
+  "name": "filesure-company-search",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Intelligent client-side company search application for the FileSure internship assessment.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0",
+    "lucide-react": "^0.511.0",
+    "papaparse": "^5.5.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.6",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.6",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}
