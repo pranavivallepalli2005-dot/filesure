@@ -1,7 +1,7 @@
 # AI Chat Export — FileSure Intelligent Company Search
 
 - **Tool:** Google Antigravity
-- **Export type:** Unedited verbatim user prompts and assistant responses exported from the local conversation transcript (	ranscript_full.jsonl).
+- **Export type:** Unedited verbatim user prompts and assistant responses exported from the local conversation transcript (`transcript_full.jsonl`).
 - **Note:** Internal tool-call payloads and <ADDITIONAL_METADATA> XML wrapper tags are omitted for readability; all message text is preserved verbatim.
 
 ---
