@@ -1,5 +1,4 @@
 # AI Chat Exports
 
-Original, unedited AI conversation exports used while building this project will be added to this folder manually before submission.
-
-Do not generate, summarize, reconstruct, or edit conversation histories in this directory.
+- **Shared ChatGPT conversation:** [https://chatgpt.com/share/6b366287-e4e8-83e8-a9d6-8f3098916bd8?ogimg=plain](https://chatgpt.com/share/6b366287-e4e8-83e8-a9d6-8f3098916bd8?ogimg=plain)
+- **Markdown export:** [`chatgpt-verify-and-propose-architecture.md`](./chatgpt-verify-and-propose-architecture.md)

@@ -1,6 +1,6 @@
 # AI Chat Export — Verify and Propose Architecture
 
-- **Source:** https://chatgpt.com/share/6b366287-e4e8-83e8-a9d6-8f3098916bd8
+- **Source:** https://chatgpt.com/share/6b366287-e4e8-83e8-a9d6-8f3098916bd8?ogimg=plain
 - **Title:** Verify and Propose Architecture
 - **Tool:** ChatGPT
 - **Turns:** 6 (3 User, 3 Assistant)

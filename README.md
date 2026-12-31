@@ -4,6 +4,12 @@ A fast, deterministic, client-side company search web application built for the 
 
 > **Disclaimer:** This is an internship assessment concept built over a provided dataset of **600 fictional companies** (`public/data/companies.csv`). It does not contain real Indian companies, directors, filings, addresses, or live MCA master data.
 
+## Links
+
+- **Live site:** https://filesure-coral-eight.vercel.app/
+- **AI chat link:** https://chatgpt.com/share/6b366287-e4e8-83e8-a9d6-8f3098916bd8?ogimg=plain
+- **AI chat Markdown export:** [`ai-chats/chatgpt-verify-and-propose-architecture.md`](ai-chats/chatgpt-verify-and-propose-architecture.md)
+
 ---
 
 ## Problem Statement
